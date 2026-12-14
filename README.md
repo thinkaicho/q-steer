@@ -6,12 +6,14 @@ Official implementation of **Q-Steer: Query-Side Target-Evidence-Guided Embeddin
 
 ## News
 
+- **2026-12** — Supplementary material is now available.
 - Q-Steer has been accepted to **AAAI 2027**.
 - **2026-12** — Repository created. Code release coming soon.
 
 ## Paper
 
-Link will be added soon.
+- **Main Paper:** Coming soon.
+- **[Supplementary Material (PDF)](./supplementary.pdf)**
 
 ## Citation
 
