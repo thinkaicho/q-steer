@@ -1,0 +1,169 @@
+G1:
+  default:
+  - a photo of a {}.
+G16:
+  default:
+  - a photo of a {}.
+  - a bad photo of a {}.
+  - a photo of many {}.
+  - a photo of the hard to see {}.
+  - a low resolution photo of the {}.
+  - a rendering of a {}.
+  - a cropped photo of the {}.
+  - a photo of a clean {}.
+  - a photo of a dirty {}.
+  - a bright photo of a {}.
+  - a close-up photo of a {}.
+  - a black and white photo of the {}.
+  - a photo of the {}.
+  - a good photo of the {}.
+  - a photo of the small {}.
+  - a photo of a large {}.
+H1:
+  sun397:
+  - a photo of a {}.
+  fgvc:
+  - a photo of a {}, a type of aircraft.
+  eurosat:
+  - a centered satellite photo of {}.
+  stanford_cars:
+  - a photo of a {}.
+  food101:
+  - a photo of {}, a type of food.
+  oxford_pets:
+  - a photo of a {}, a type of pet.
+  oxford_flowers:
+  - a photo of a {}, a type of flower.
+  caltech101:
+  - a photo of a {}.
+  dtd:
+  - '{} texture'
+  ucf101:
+  - a photo of a person doing {}.
+  imagenet:
+  - a photo of a {}.
+H16:
+  inherit_G16:
+  - sun397
+  - stanford_cars
+  - caltech101
+  - imagenet
+  fgvc:
+  - a photo of a {}, a type of aircraft.
+  - a bad photo of a {}, a type of aircraft.
+  - a photo of many {}, a type of aircraft.
+  - a photo of the hard to see {}, a type of aircraft.
+  - a low resolution photo of the {}, a type of aircraft.
+  - a rendering of a {}, a type of aircraft.
+  - a cropped photo of the {}, a type of aircraft.
+  - a photo of a clean {}, a type of aircraft.
+  - a photo of a dirty {}, a type of aircraft.
+  - a bright photo of a {}, a type of aircraft.
+  - a close-up photo of a {}, a type of aircraft.
+  - a black and white photo of the {}, a type of aircraft.
+  - a photo of the {}, a type of aircraft.
+  - a good photo of the {}, a type of aircraft.
+  - a photo of the small {}, a type of aircraft.
+  - a photo of a large {}, a type of aircraft.
+  eurosat:
+  - a centered satellite photo of {}.
+  - a bad centered satellite photo of {}.
+  - a centered satellite photo of many {}.
+  - a centered satellite photo of the hard to see {}.
+  - a low resolution centered satellite photo of the {}.
+  - a rendered centered satellite photo of {}.
+  - a cropped centered satellite photo of the {}.
+  - a clean centered satellite photo of {}.
+  - a dirty centered satellite photo of {}.
+  - a bright centered satellite photo of {}.
+  - a close-up centered satellite photo of {}.
+  - a black and white centered satellite photo of the {}.
+  - a centered satellite photo of the {}.
+  - a good centered satellite photo of the {}.
+  - a centered satellite photo of the small {}.
+  - a centered satellite photo of a large {}.
+  food101:
+  - a photo of {}, a type of food.
+  - a bad photo of {}, a type of food.
+  - a photo of many {}, a type of food.
+  - a photo of the hard to see {}, a type of food.
+  - a low resolution photo of the {}, a type of food.
+  - a rendering of {}, a type of food.
+  - a cropped photo of the {}, a type of food.
+  - a photo of a clean {}, a type of food.
+  - a photo of a dirty {}, a type of food.
+  - a bright photo of {}, a type of food.
+  - a close-up photo of {}, a type of food.
+  - a black and white photo of the {}, a type of food.
+  - a photo of the {}, a type of food.
+  - a good photo of the {}, a type of food.
+  - a photo of the small {}, a type of food.
+  - a photo of a large {}, a type of food.
+  oxford_pets:
+  - a photo of a {}, a type of pet.
+  - a bad photo of a {}, a type of pet.
+  - a photo of many {}, a type of pet.
+  - a photo of the hard to see {}, a type of pet.
+  - a low resolution photo of the {}, a type of pet.
+  - a rendering of a {}, a type of pet.
+  - a cropped photo of the {}, a type of pet.
+  - a photo of a clean {}, a type of pet.
+  - a photo of a dirty {}, a type of pet.
+  - a bright photo of a {}, a type of pet.
+  - a close-up photo of a {}, a type of pet.
+  - a black and white photo of the {}, a type of pet.
+  - a photo of the {}, a type of pet.
+  - a good photo of the {}, a type of pet.
+  - a photo of the small {}, a type of pet.
+  - a photo of a large {}, a type of pet.
+  oxford_flowers:
+  - a photo of a {}, a type of flower.
+  - a bad photo of a {}, a type of flower.
+  - a photo of many {}, a type of flower.
+  - a photo of the hard to see {}, a type of flower.
+  - a low resolution photo of the {}, a type of flower.
+  - a rendering of a {}, a type of flower.
+  - a cropped photo of the {}, a type of flower.
+  - a photo of a clean {}, a type of flower.
+  - a photo of a dirty {}, a type of flower.
+  - a bright photo of a {}, a type of flower.
+  - a close-up photo of a {}, a type of flower.
+  - a black and white photo of the {}, a type of flower.
+  - a photo of the {}, a type of flower.
+  - a good photo of the {}, a type of flower.
+  - a photo of the small {}, a type of flower.
+  - a photo of a large {}, a type of flower.
+  dtd:
+  - '{} texture.'
+  - a bad photo of {} texture.
+  - a photo of many {} textures.
+  - a photo of the hard to see {} texture.
+  - a low resolution photo of the {} texture.
+  - a rendering of {} texture.
+  - a cropped photo of the {} texture.
+  - a photo of clean {} texture.
+  - a photo of dirty {} texture.
+  - a bright photo of {} texture.
+  - a close-up photo of {} texture.
+  - a black and white photo of the {} texture.
+  - a photo of the {} texture.
+  - a good photo of the {} texture.
+  - a photo of the small {} texture.
+  - a photo of a large {} texture.
+  ucf101:
+  - a photo of a person doing {}.
+  - a bad photo of a person doing {}.
+  - a photo of many people doing {}.
+  - a photo of a hard to see person doing {}.
+  - a low resolution photo of a person doing {}.
+  - a rendering of a person doing {}.
+  - a cropped photo of a person doing {}.
+  - a clean photo of a person doing {}.
+  - a dirty photo of a person doing {}.
+  - a bright photo of a person doing {}.
+  - a close-up photo of a person doing {}.
+  - a black and white photo of the person doing {}.
+  - a photo of the person doing {}.
+  - a good photo of a person doing {}.
+  - a photo of the small person doing {}.
+  - a photo of a large person doing {}.

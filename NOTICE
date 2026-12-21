@@ -1,0 +1,18 @@
+Q-Steer
+Copyright (C) 2026 Q-Steer Authors
+
+Q-Steer is licensed under the GNU Affero General Public License, version 3.
+See LICENSE for the full terms.
+
+OpenAI CLIP (MIT) provides the image and text encoders. The ImageNet class
+names follow the CLIP class list.
+https://github.com/openai/CLIP/tree/a1d071733d7111c9c014f024669f959182114e33
+
+CoOp provides the fixed dataset splits.
+https://github.com/KaiyangZhou/CoOp/blob/main/DATASETS.md
+
+The batch and online evaluation protocols follow StatA.
+https://github.com/MaxZanella/StatA
+
+The optional text encoder training follows ORION.
+https://github.com/omchakrabarty/ORION

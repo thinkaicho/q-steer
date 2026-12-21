@@ -1,0 +1,15 @@
+# Use the CUDA 11.8 wheels in README.md for the paper setup.
+torch==2.0.1
+torchvision==0.15.2
+
+numpy==1.24.4
+PyYAML==6.0.2
+Pillow==10.4.0
+ftfy==6.2.3
+regex==2024.11.6
+tqdm==4.66.5
+setuptools>=77,<81
+clip @ git+https://github.com/openai/CLIP.git@a1d071733d7111c9c014f024669f959182114e33
+
+# Dataset preparation
+gdown==5.2.0
